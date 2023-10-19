@@ -1,3 +1,5 @@
+仓库中已经编好了，要自己编译参考下面步骤
+
 先下载mingw x86_64-13.2.0-release-win32-seh-msvcrt-rt_v11-rev0.7z
 https://github.com/ThisisGame/openh264/releases/tag/v2.3.1
 
